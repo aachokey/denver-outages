@@ -1,41 +1,6 @@
 [
   {
     "type": "Feature",
-    "id": 303271,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -104.48815445985521,
-        40.390973170178526
-      ]
-    },
-    "properties": {
-      "objectid": 303271,
-      "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 2,
-      "off_": 1795578300000,
-      "etr": 1795592700000,
-      "ticket": "25211042",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4922921.159500003,-11631568.1484",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{2D091C45-5DC5-46A9-8060-F9BD32ADC3FE}",
-      "county": "WELD",
-      "cause": "Unplanned",
-      "city": "Kersey",
-      "xcelarea": "Kersey"
-    },
-    "resolvedAt": 1795702422000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
     "id": 303382,
     "geometry": {
       "type": "Point",
@@ -67,76 +32,6 @@
       "xcelarea": "Lafayette"
     },
     "resolvedAt": 1795756515000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 303560,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -105.26218621014424,
-        40.019224179790392
-      ]
-    },
-    "properties": {
-      "objectid": 303560,
-      "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 1,
-      "off_": 1795606080000,
-      "etr": 1795645800000,
-      "ticket": "25211042",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4868736.278300002,-11717732.9687",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{65203450-9ABD-41D1-A529-052B40714445}",
-      "county": "BOULDER",
-      "cause": "Unplanned",
-      "city": "Boulder",
-      "xcelarea": "Boulder"
-    },
-    "resolvedAt": 1795702422000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 303728,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -105.05445151036066,
-        39.710194780061698
-      ]
-    },
-    "properties": {
-      "objectid": 303728,
-      "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 23,
-      "off_": 1795639620000,
-      "etr": 1795654800000,
-      "ticket": "25211042",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4823917.513800003,-11694608.047699999",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{18ADACBB-E19B-42BD-8911-17263119E5FB}",
-      "county": "JEFFERSON",
-      "cause": "Unplanned",
-      "city": "Lakewood",
-      "xcelarea": "Lakewood"
-    },
-    "resolvedAt": 1795702422000,
     "status": "resolved"
   },
   {
@@ -627,6 +522,76 @@
       "xcelarea": "Aurora"
     },
     "resolvedAt": 1795848859000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 304336,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.03915228029895,
+        39.697046470284029
+      ]
+    },
+    "properties": {
+      "objectid": 304336,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 1,
+      "off_": 1795821720000,
+      "etr": 1795836600000,
+      "ticket": "27235042",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4822015.069300003,-11692904.9452",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{538A14DE-AC70-4798-858C-48D2E919E5B1}",
+      "county": "DENVER",
+      "cause": "Unplanned",
+      "city": "Denver",
+      "xcelarea": "Denver"
+    },
+    "resolvedAt": 1795881641000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 304337,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.03915228029895,
+        39.697046470284029
+      ]
+    },
+    "properties": {
+      "objectid": 304337,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 1,
+      "off_": 1795821720000,
+      "etr": 1795836600000,
+      "ticket": "27235042",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4822015.069300003,-11692904.9452",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{2C90FAEC-949E-4EAF-97F8-ED9FEB78F18C}",
+      "county": "DENVER",
+      "cause": "Unplanned",
+      "city": "Denver",
+      "xcelarea": "Denver"
+    },
+    "resolvedAt": 1795881641000,
     "status": "resolved"
   }
 ]
