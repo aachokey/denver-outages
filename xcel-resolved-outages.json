@@ -3883,5 +3883,110 @@
     },
     "resolvedAt": 1796466643000,
     "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 308952,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.07244574017366,
+        39.948858519977911
+      ]
+    },
+    "properties": {
+      "objectid": 308952,
+      "boundary": null,
+      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 1,
+      "off_": 1796411520000,
+      "etr": 1796443200000,
+      "ticket": "5032642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4858513.319700003,-11696611.1562",
+      "states": "CO",
+      "crewstatus": "Crew Onsite",
+      "globalid": "{20430042-4658-4819-A24C-98A51DF43BCE}",
+      "county": "BROOMFIELD",
+      "cause": "Unplanned",
+      "city": "Broomfield",
+      "xcelarea": "Broomfield"
+    },
+    "resolvedAt": 1796497692000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 308972,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.2358600099513,
+        39.936620929966701
+      ]
+    },
+    "properties": {
+      "objectid": 308972,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 2,
+      "off_": 1796423160000,
+      "etr": null,
+      "ticket": "5032642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4856736.475599997,-11714802.3495",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{EAB4DC52-BBDA-4E38-AB8C-5BDF41D18324}",
+      "county": "BOULDER",
+      "cause": "Planned",
+      "city": "Boulder",
+      "xcelarea": "Boulder"
+    },
+    "resolvedAt": 1796497692000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 308980,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.03338508988669,
+        39.914494649953582
+      ]
+    },
+    "properties": {
+      "objectid": 308980,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 2,
+      "off_": 1796438100000,
+      "etr": 1796453100000,
+      "ticket": "5032642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4853524.643700004,-11692262.9445",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{488A178D-CA5D-4135-8FBA-25C8D48B3F4D}",
+      "county": "ADAMS, BROOMFIELD",
+      "cause": "Unplanned",
+      "city": "Broomfield",
+      "xcelarea": "Broomfield"
+    },
+    "resolvedAt": 1796497692000,
+    "status": "resolved"
   }
 ]
