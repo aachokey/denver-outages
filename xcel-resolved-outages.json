@@ -2906,6 +2906,41 @@
   },
   {
     "type": "Feature",
+    "id": 309099,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -104.98878600966614,
+        39.686606279763453
+      ]
+    },
+    "properties": {
+      "objectid": 309099,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 14,
+      "off_": 1796459220000,
+      "etr": null,
+      "ticket": "5180242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4820504.723899998,-11687298.1976",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{C95E9A99-6709-43FD-BDE8-F238D0A45777}",
+      "county": "DENVER",
+      "cause": "Planned",
+      "city": "Denver",
+      "xcelarea": "Denver"
+    },
+    "resolvedAt": 1796548660000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
     "id": 309116,
     "geometry": {
       "type": "Point",
@@ -3042,6 +3077,111 @@
       "xcelarea": "Leadville"
     },
     "resolvedAt": 1796519196000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 309221,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.10431621024784,
+        39.781060220081123
+      ]
+    },
+    "properties": {
+      "objectid": 309221,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 2,
+      "off_": 1796480100000,
+      "etr": 1796508000000,
+      "ticket": "5180242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4834177.368199997,-11700158.9607",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{64FD7782-A75B-4DC9-9B21-216FC4A68E60}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Wheat Ridge",
+      "xcelarea": "Wheat Ridge"
+    },
+    "resolvedAt": 1796548660000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 309279,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -103.22234407035499,
+        40.626259469803344
+      ]
+    },
+    "properties": {
+      "objectid": 309279,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1796492940000,
+      "etr": 1796508000000,
+      "ticket": "5180242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4957370.338399999,-11490658.7804",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{ABA11A47-96D8-4995-8DC3-14C4E15C9706}",
+      "county": "LOGAN",
+      "cause": "Unplanned",
+      "city": "Sterling",
+      "xcelarea": "Sterling"
+    },
+    "resolvedAt": 1796548660000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 309281,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -104.89475257019022,
+        40.465690790195573
+      ]
+    },
+    "properties": {
+      "objectid": 309281,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1796493000000,
+      "etr": 1796508000000,
+      "ticket": "5180242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4933847.769000001,-11676830.443",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{F802DDC0-FDE5-43E1-BD42-12EA367723EE}",
+      "county": "WELD",
+      "cause": "Unplanned",
+      "city": "Windsor",
+      "xcelarea": "Windsor"
+    },
+    "resolvedAt": 1796548660000,
     "status": "resolved"
   }
 ]
