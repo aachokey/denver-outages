@@ -1,111 +1,6 @@
 [
   {
     "type": "Feature",
-    "id": 313195,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -105.25096404957651,
-        39.943467869767098
-      ]
-    },
-    "properties": {
-      "objectid": 313195,
-      "boundary": null,
-      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 1,
-      "off_": 1797094980000,
-      "etr": 1797110100000,
-      "ticket": "12200642",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4857730.581900001,-11716483.7235",
-      "states": "CO",
-      "crewstatus": "Crew Onsite",
-      "globalid": "{7BDF5A8F-65EE-4C16-8147-B104B5627456}",
-      "county": "BOULDER",
-      "cause": "Unplanned",
-      "city": "Boulder",
-      "xcelarea": "Boulder"
-    },
-    "resolvedAt": 1797185733000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 313209,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -104.65244318027314,
-        39.726802469882678
-      ]
-    },
-    "properties": {
-      "objectid": 313209,
-      "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 1,
-      "off_": 1797097680000,
-      "etr": 1797112800000,
-      "ticket": "12200642",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4826321.018399999,-11649856.6851",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{23C98B6C-61BD-4219-8AED-29581B5C8004}",
-      "county": "ARAPAHOE",
-      "cause": "Unplanned",
-      "city": "Watkins",
-      "xcelarea": "Watkins"
-    },
-    "resolvedAt": 1797185733000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 313233,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -104.84757273975288,
-        39.719949959731395
-      ]
-    },
-    "properties": {
-      "objectid": 313233,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797105780000,
-      "etr": 1797120900000,
-      "ticket": "12200642",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4825329.236599997,-11671578.408300001",
-      "states": "CO",
-      "crewstatus": "",
-      "globalid": "{5AFD1515-C186-4A1F-866D-49A87CB39402}",
-      "county": "ARAPAHOE",
-      "cause": "Unplanned",
-      "city": "Aurora",
-      "xcelarea": "Aurora"
-    },
-    "resolvedAt": 1797185733000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
     "id": 313288,
     "geometry": {
       "type": "Point",
@@ -452,6 +347,76 @@
       "xcelarea": "Denver"
     },
     "resolvedAt": 1797312647000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 313770,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -104.98156081042862,
+        39.800168390065721
+      ]
+    },
+    "properties": {
+      "objectid": 313770,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 1,
+      "off_": 1797239580000,
+      "etr": 1797265800000,
+      "ticket": "14222642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4836945.6450999975,-11686493.892099999",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{4364AC6F-77C9-4927-9500-28FFD09E8ED2}",
+      "county": "ADAMS",
+      "cause": "Unplanned",
+      "city": "Denver",
+      "xcelarea": "Denver"
+    },
+    "resolvedAt": 1797386422000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 313884,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -104.76776885961748,
+        39.750436219749695
+      ]
+    },
+    "properties": {
+      "objectid": 313884,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 1,
+      "off_": 1797245340000,
+      "etr": 1797260400000,
+      "ticket": "14222642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4829742.349600002,-11662694.681",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{BA3A0852-0E5D-4EFB-ADCB-4CE44689B1CB}",
+      "county": "ADAMS",
+      "cause": "Unplanned",
+      "city": "Aurora",
+      "xcelarea": "Aurora"
+    },
+    "resolvedAt": 1797386422000,
     "status": "resolved"
   }
 ]
