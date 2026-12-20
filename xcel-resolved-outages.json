@@ -1,76 +1,6 @@
 [
   {
     "type": "Feature",
-    "id": 315995,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -104.90507037969344,
-        40.336824710259592
-      ]
-    },
-    "properties": {
-      "objectid": 315995,
-      "boundary": null,
-      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
-      "customers": 3,
-      "off_": 1797555900000,
-      "etr": null,
-      "ticket": "18035442",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4915010.1325,-11677979.0163",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{4D67A095-AB4E-4A12-A80C-A97E9E40F854}",
-      "county": "WELD",
-      "cause": "Planned",
-      "city": "Johnstown",
-      "xcelarea": "Johnstown"
-    },
-    "resolvedAt": 1797612080000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 316002,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -104.86307010043701,
-        39.732942499819963
-      ]
-    },
-    "properties": {
-      "objectid": 316002,
-      "boundary": null,
-      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 13,
-      "off_": 1797561900000,
-      "etr": 1797582600000,
-      "ticket": "18035442",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4827209.764799997,-11673303.566599999",
-      "states": "CO",
-      "crewstatus": "Crew Onsite",
-      "globalid": "{1E35712C-B1B1-4CFA-BE10-837F591B3812}",
-      "county": "ARAPAHOE",
-      "cause": "Unplanned",
-      "city": "Aurora",
-      "xcelarea": "Aurora"
-    },
-    "resolvedAt": 1797612080000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
     "id": 316031,
     "geometry": {
       "type": "Point",
@@ -3182,6 +3112,146 @@
       "xcelarea": "Aurora"
     },
     "resolvedAt": 1797779167000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 316915,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.34122405012448,
+        39.660881450238428
+      ]
+    },
+    "properties": {
+      "objectid": 316915,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 1,
+      "off_": 1797751740000,
+      "etr": 1797766200000,
+      "ticket": "20080207",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4816784.178199999,-11726531.4208",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{57C332D2-CFAE-4897-AA7B-42771385CE56}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
+    },
+    "resolvedAt": 1797794908000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 316924,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -104.90755654000577,
+        39.776694890195365
+      ]
+    },
+    "properties": {
+      "objectid": 316924,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 338,
+      "off_": 1797752280000,
+      "etr": 1797767100000,
+      "ticket": "20080207",
+      "outageimpact": "Medium",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4833545.053300001,-11678255.7744",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{BA8435C8-108A-4AE7-A552-CB7CA6F76DDA}",
+      "county": "DENVER, ADAMS",
+      "cause": "Unplanned",
+      "city": "Denver,  Commerce City",
+      "xcelarea": "Denver,  Commerce City"
+    },
+    "resolvedAt": 1797794908000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 316926,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.00263828018061,
+        39.646717549763203
+      ]
+    },
+    "properties": {
+      "objectid": 316926,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 6,
+      "off_": 1797752700000,
+      "etr": 1797767100000,
+      "ticket": "20080207",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4814736.2645,-11688840.2253",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{B2A0DDCF-E453-4023-A04B-498C4F02BE04}",
+      "county": "ARAPAHOE",
+      "cause": "Planned",
+      "city": "Englewood",
+      "xcelarea": "Englewood"
+    },
+    "resolvedAt": 1797794908000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 316931,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.1191604400249,
+        39.626218859692329
+      ]
+    },
+    "properties": {
+      "objectid": 316931,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797753120000,
+      "etr": 1797768000000,
+      "ticket": "20080207",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4811773.166299999,-11701811.4128",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{A543F54D-35BE-4331-A35F-792C9C1DB5B7}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Littleton",
+      "xcelarea": "Littleton"
+    },
+    "resolvedAt": 1797794908000,
     "status": "resolved"
   }
 ]
