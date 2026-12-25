@@ -36,146 +36,6 @@
   },
   {
     "type": "Feature",
-    "id": 318251,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -105.10777779992326,
-        39.805613140189784
-      ]
-    },
-    "properties": {
-      "objectid": 318251,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797986700000,
-      "etr": 1798001100000,
-      "ticket": "23012207",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4837734.588600002,-11700544.303100001",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{818310C2-8AC2-4FA0-86BC-357142A8F512}",
-      "county": "JEFFERSON",
-      "cause": "Unplanned",
-      "city": "Arvada",
-      "xcelarea": "Arvada"
-    },
-    "resolvedAt": 1798041443000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 318252,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -105.27972297020386,
-        39.999817989716128
-      ]
-    },
-    "properties": {
-      "objectid": 318252,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797986760000,
-      "etr": 1798002000000,
-      "ticket": "23012207",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4865915.830300003,-11719685.1519",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{D5FD7B32-A9DC-42A0-A344-FB1686F56BA9}",
-      "county": "BOULDER",
-      "cause": "Unplanned",
-      "city": "Boulder",
-      "xcelarea": "Boulder"
-    },
-    "resolvedAt": 1798041443000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 318253,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -104.75299729007217,
-        39.775295040022378
-      ]
-    },
-    "properties": {
-      "objectid": 318253,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797987780000,
-      "etr": 1798002900000,
-      "ticket": "23012207",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4833342.294500001,-11661050.317400001",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{03C061AD-9E8E-4287-8F33-294B0EEE043D}",
-      "county": "DENVER",
-      "cause": "Unplanned",
-      "city": "Denver",
-      "xcelarea": "Denver"
-    },
-    "resolvedAt": 1798041443000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 318254,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -105.04983874042846,
-        39.683362910172278
-      ]
-    },
-    "properties": {
-      "objectid": 318254,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797988260000,
-      "etr": 1798002900000,
-      "ticket": "23012207",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4820035.563600004,-11694094.556499999",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{47D67CFD-799A-4D7D-A066-76FAB6BA3D81}",
-      "county": "DENVER",
-      "cause": "Unplanned",
-      "city": "Denver",
-      "xcelarea": "Denver"
-    },
-    "resolvedAt": 1798041443000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
     "id": 318294,
     "geometry": {
       "type": "Point",
@@ -2167,6 +2027,41 @@
       "xcelarea": "Golden"
     },
     "resolvedAt": 1798188202000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 319033,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.12157931023425,
+        39.804877970011141
+      ]
+    },
+    "properties": {
+      "objectid": 319033,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1798161300000,
+      "etr": 1798175700000,
+      "ticket": "25013807",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4837628.058899999,-11702080.6802",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{642804CF-7BA2-4754-8160-A35114E47801}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Arvada",
+      "xcelarea": "Arvada"
+    },
+    "resolvedAt": 1798215557000,
     "status": "resolved"
   }
 ]
