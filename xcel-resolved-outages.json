@@ -36,181 +36,6 @@
   },
   {
     "type": "Feature",
-    "id": 318173,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -104.94532351028242,
-        39.770085379863914
-      ]
-    },
-    "properties": {
-      "objectid": 318173,
-      "boundary": null,
-      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 1,
-      "off_": 1797960240000,
-      "etr": 1797975000000,
-      "ticket": "22183006",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4832587.746799998,-11682459.9743",
-      "states": "CO",
-      "crewstatus": "Crew Onsite",
-      "globalid": "{DB0F3599-9C7D-4103-BD4F-4289C5FF77AF}",
-      "county": "DENVER",
-      "cause": "Unplanned",
-      "city": "Denver",
-      "xcelarea": "Denver"
-    },
-    "resolvedAt": 1798014498000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 318177,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -105.12856560970847,
-        39.76203421994218
-      ]
-    },
-    "properties": {
-      "objectid": 318177,
-      "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 8,
-      "off_": 1797962340000,
-      "etr": 1797976800000,
-      "ticket": "22183006",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4831421.759199999,-11702858.3915",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{BAFD337C-B582-46E3-8702-1891D9252ABF}",
-      "county": "JEFFERSON",
-      "cause": "Unplanned",
-      "city": "Wheat Ridge",
-      "xcelarea": "Wheat Ridge"
-    },
-    "resolvedAt": 1798014498000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 318187,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -106.31942088990539,
-        39.276002610081875
-      ]
-    },
-    "properties": {
-      "objectid": 318187,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797963540000,
-      "etr": 1797978600000,
-      "ticket": "22183006",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4761284.043200001,-11835423.7949",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{606D447B-DD5B-47A8-8271-2D6DD3982AF5}",
-      "county": "LAKE",
-      "cause": "Unplanned",
-      "city": "Leadville",
-      "xcelarea": "Leadville"
-    },
-    "resolvedAt": 1798014498000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 318188,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -104.96324044006522,
-        39.735400360223586
-      ]
-    },
-    "properties": {
-      "objectid": 318188,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 63,
-      "off_": 1797963960000,
-      "etr": 1797978600000,
-      "ticket": "22183006",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4827565.553099997,-11684454.4778",
-      "states": "CO",
-      "crewstatus": "",
-      "globalid": "{1321FA8C-5154-4F28-822A-8012941E5D10}",
-      "county": "DENVER",
-      "cause": "Unplanned",
-      "city": "Denver",
-      "xcelarea": "Denver"
-    },
-    "resolvedAt": 1798014498000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
-    "id": 318189,
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        -104.75267823992429,
-        40.369094030016228
-      ]
-    },
-    "properties": {
-      "objectid": 318189,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797964080000,
-      "etr": 1797978600000,
-      "ticket": "22183006",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4919723.877400003,-11661014.800900001",
-      "states": "CO",
-      "crewstatus": "",
-      "globalid": "{E3C39ADC-01C8-4853-AB2B-5DDB7DF6DF80}",
-      "county": "WELD",
-      "cause": "Unplanned",
-      "city": "Greeley",
-      "xcelarea": "Greeley"
-    },
-    "resolvedAt": 1798014498000,
-    "status": "resolved"
-  },
-  {
-    "type": "Feature",
     "id": 318251,
     "geometry": {
       "type": "Point",
@@ -1506,6 +1331,76 @@
   },
   {
     "type": "Feature",
+    "id": 318660,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -104.54541910016729,
+        39.735593000254248
+      ]
+    },
+    "properties": {
+      "objectid": 318660,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1798087260000,
+      "etr": 1798155900000,
+      "ticket": "24183407",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4827593.439300001,-11637942.819",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{E87B63AB-1B9F-4C6E-A73F-ECF9A7238C0A}",
+      "county": "ARAPAHOE",
+      "cause": "Unplanned",
+      "city": "Watkins",
+      "xcelarea": "Watkins"
+    },
+    "resolvedAt": 1798188202000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 318661,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.16163268964002,
+        39.714220330147398
+      ]
+    },
+    "properties": {
+      "objectid": 318661,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 28,
+      "off_": 1798078020000,
+      "etr": 1798142400000,
+      "ticket": "24183407",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4824500.047899999,-11706539.401999999",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{912CC8C2-B384-4E31-A251-24CC2F7241EB}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Golden",
+      "xcelarea": "Golden"
+    },
+    "resolvedAt": 1798188202000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
     "id": 318675,
     "geometry": {
       "type": "Point",
@@ -2097,6 +1992,181 @@
       "xcelarea": "Littleton"
     },
     "resolvedAt": 1798162536000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 318954,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.22852868015286,
+        39.702569149926475
+      ]
+    },
+    "properties": {
+      "objectid": 318954,
+      "boundary": null,
+      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 5,
+      "off_": 1798133100000,
+      "etr": 1798147800000,
+      "ticket": "24183407",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4822814.108199999,-11713986.229600001",
+      "states": "CO",
+      "crewstatus": "Crew Onsite",
+      "globalid": "{591223EB-C84B-4F03-A84E-38F5658118E9}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Golden",
+      "xcelarea": "Golden"
+    },
+    "resolvedAt": 1798188202000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 318960,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -104.92028416020869,
+        39.814739890205708
+      ]
+    },
+    "properties": {
+      "objectid": 318960,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 1,
+      "off_": 1798135080000,
+      "etr": 1798149600000,
+      "ticket": "24183407",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4839057.193499997,-11679672.6066",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{DA30E336-BC36-482F-B2BF-A6E86E80FE95}",
+      "county": "ADAMS",
+      "cause": "Unplanned",
+      "city": "Commerce City",
+      "xcelarea": "Commerce City"
+    },
+    "resolvedAt": 1798188202000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 318964,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -104.96277540020894,
+        40.331109159710905
+      ]
+    },
+    "properties": {
+      "objectid": 318964,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 85,
+      "off_": 1798136220000,
+      "etr": 1798151400000,
+      "ticket": "24183407",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4914175.467799999,-11684402.709800001",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{AC6C2456-BED5-432E-9488-799781E3360D}",
+      "county": "WELD",
+      "cause": "Unplanned",
+      "city": "Johnstown",
+      "xcelarea": "Johnstown"
+    },
+    "resolvedAt": 1798188202000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 318965,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -104.80799936972929,
+        40.458354230214738
+      ]
+    },
+    "properties": {
+      "objectid": 318965,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 2,
+      "off_": 1798136940000,
+      "etr": 1798151400000,
+      "ticket": "24183407",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4932774.342100002,-11667173.120900001",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{FBD8E371-74CD-4698-8150-C8E99DC497E6}",
+      "county": "WELD",
+      "cause": "Unplanned",
+      "city": "Greeley",
+      "xcelarea": "Greeley"
+    },
+    "resolvedAt": 1798188202000,
+    "status": "resolved"
+  },
+  {
+    "type": "Feature",
+    "id": 318966,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.16382365007527,
+        39.781389420011337
+      ]
+    },
+    "properties": {
+      "objectid": 318966,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1798136820000,
+      "etr": 1798151400000,
+      "ticket": "24183407",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4834225.054200001,-11706783.2986",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{4A30A815-3982-459A-A62B-21412958A157}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Golden",
+      "xcelarea": "Golden"
+    },
+    "resolvedAt": 1798188202000,
     "status": "resolved"
   }
 ]
